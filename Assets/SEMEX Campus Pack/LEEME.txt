@@ -1,0 +1,10 @@
+SEMEX · Campus Monterrey
+
+Abre ‘Campus Monterrey - Mapa editable.unity’ o arrastra ‘Prefabs/Campus Monterrey.prefab’ a tu escena.
+Incluye calzadas, árboles y edificios editables. Los autos y semáforos de este paquete son modelos.
+Escala en metros. X positivo apunta al este y Z positivo al norte. El origen está cerca del centro del campus.
+
+Materiales preparados para Unity 6 con URP. Se usó Unity 6000.6.8f1 y URP 17.6.0.
+
+Cartografía © OpenStreetMap contributors. Datos ODbL: https://www.openstreetmap.org/copyright
+Fuentes y generadores en el proyecto completo que acompaña al paquete. Las fachadas y alturas faltantes son aproximaciones.
