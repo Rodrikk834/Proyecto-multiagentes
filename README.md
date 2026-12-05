@@ -1,3 +1,14 @@
+<h1><b>Hacia una movilidad más inteligente:</b> simulación y evaluación de estrategias de control semafórico.</h1>
+<p class="subtitle">Katia Marlene Villarreal Alvarado | A00842228
+<br>Regina Aguilar García  | A00841923
+<br>Rodrigo Torres Muñiz | A01178645
+<br>Rodrigo Peña González	| 
+<br>Iván Burrola | </p>
+El tráfico vehicular es uno de los retos que enfrentan las ciudades, especialmente en zonas donde varios cruces se conectan y reciben diferentes cantidades de vehículos a lo largo del día. Tomando en cuenta esto, el funcionamiento de los semáforos influye directamente en la circulación, ya que una distribución poco adecuada de los tiempos de paso puede provocar que se acumulen vehículos y aumenten los tiempos de espera. Los sistemas de control con tiempos fijos cuentan con ciclos establecidos que no necesariamente responden a los cambios en la demanda vehicular. Por esto, es que resulta importante analizar y evaluar otras opciones que permitan que los semáforos decidan qué hacer en base a las condiciones del tráfico.
+
+Tomando en cuenta este contexto, el aprendizaje por refuerzo se ha convertido en una de las estrategias estudiadas para el control adaptativo de semáforos. Noaeen et al. [1] realizaron una revisión de investigaciones sobre el uso de aprendizaje por refuerzo en redes de tráfico con múltiples intersecciones, en la que identifican diferentes métodos y enfoques para mejorar el funcionamiento de estos sistemas. Por otra parte, Jiang et al. [2] presentan un método de aprendizaje por refuerzo multiagente que busca mejorar la comunicación entre intersecciones para coordinar sus decisiones. Estos trabajos muestran el interés por utilizar técnicas de inteligencia artificial y sistemas multiagente para atender problemas de tráfico que no pueden analizarse únicamente desde una sola intersección.
+
+
 <h1>Como correr la simulación?</h1>
 - Clonar el repo de github al local.<br>
 - Descargar todas las dependencias<br>
