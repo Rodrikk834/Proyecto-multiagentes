@@ -8,3 +8,6 @@
 - Correr el archivo python "Simulación de transito websockets.py"<br>
 - Correr el proyecto de Unity<br>
 - Esperar a que la simulación termine de generarse, y dar enter al terminar en la terminal del archivo .py
+<br><br>
+<h2><a href="https://canva.link/59rlc70cfdarf7y">- Liga de la presentación al socio</a></h2><br><br>
+<h2><a href="https://docs.google.com/document/d/1vKOQuDxgUCovolk5ylcRJXIvger4z5Adv_jR-GcrWXI/edit?usp=sharing">- Liga del reporte</a></h2><br><br>
